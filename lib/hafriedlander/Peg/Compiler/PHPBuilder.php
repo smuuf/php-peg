@@ -50,7 +50,7 @@ class PHPBuilder {
 		return $this;
 	}
 
-	function replace(array $replacements, array &$array = \null) {
+	function replace(array $replacements, ?array &$array = \null) {
 		if ($array === \null) {
 			unset($array);
 			$array =& $this->lines;
